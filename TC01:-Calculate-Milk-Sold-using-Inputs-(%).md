@@ -30,7 +30,7 @@
 * Milk Fat (Kg) - 9000
 * Milk Fat (%) - 9000
 * Nitrogen (Kg) - 158
-* Nigrogen (%) - 1.58
+* Nitrogen (%) - 1.58
 * Phosphorus (Kg): 105
 * Phosphorus (%): 1.05
 * Potassium (Kg): 14

@@ -10,6 +10,3 @@ This is the nutrient calculator module of farm build javaScript api.
 * MilkSold
   * nutrientOfMilkSoldByKg (milkSoldPerYearInLitre, milkProteinInKg, milkFatInKg)
   * nutrientOfMilkSoldByPercent (milkSoldPerYearInLitre, milkProteinPercentage, milkFatPercentage)
-
-
-[![Build Status](https://api.travis-ci.org/SpatialVision/farm-build-nutrient-calculator.svg?branch=master)](https://travis-ci.org/SpatialVision/farm-build-nutrient-calculator)

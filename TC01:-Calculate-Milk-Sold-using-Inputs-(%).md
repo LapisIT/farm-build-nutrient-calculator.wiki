@@ -13,3 +13,30 @@
 * Milk Sold Per Year (L) - 10,000
 * Milk Protein (%) - 10
 * Milk Fat (%) - 90
+
+**Expected Result:**
+
+1. Nutrient of Milk Sold (Kg) component of calculator is populated
+
+* Milk Sold Per Year (L) - 10,000
+* Milk Protein (Kg) - 1000
+* Milk Fat (Kg) - 9000
+
+2. Summary component of calculator is populated
+
+* Milk Sold Per Year (L) - 10,000
+* Milk Protein (Kg) - 1000
+* Milk Protein (%) - 10
+* Milk Fat (Kg) - 9000
+* Milk Fat (%) - 9000
+* Nitrogen (Kg) - 158
+* Nigrogen (%) - 1.58
+* Phosphorus (Kg): 105
+* Phosphorus (%): 1.05
+* Potassium (Kg): 14
+* Potassium (%): 0.14
+* Sulphur (Kg): 6
+* Sulphur (%): 0.06
+
+
+

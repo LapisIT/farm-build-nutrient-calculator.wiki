@@ -71,7 +71,7 @@ The Farm Build Nutrient Calculator Prototype app comes preconfigured with unit t
 configuration file to run them.
 
 * the configuration is found at `karma.conf.js`
-* the unit tests are found next to the code they are testing and are named as `..._spec.js`.
+* the unit tests are found next to the code they are testing and are named as `...-spec.js`.
 
 The easiest way to run the unit tests is to use the supplied npm script:
 
@@ -116,7 +116,7 @@ development server.
 
 ### Travis CI
 
-[Travis CI][travis] is a continuous integration service, which can monitor GitHub for new commits
+[Travis CI](https://travis-ci.org) is a continuous integration service, which can monitor GitHub for new commits
 to your repository and execute scripts such as building the app or running tests.
 Farm Build Nutrient Calculator Prototype project contains a Travis configuration file, `.travis.yml`, which will cause Travis to run your
 tests when you push to GitHub.

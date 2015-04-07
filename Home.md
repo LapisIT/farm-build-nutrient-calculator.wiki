@@ -22,7 +22,7 @@ its package manager (npm) installed.  You can get them from [http://nodejs.org/]
 
 ### Clone Farm Build Nutrient Calculator Prototype
 
-Clone the Farm Build Nutrient Calculator Prototype repository using [git]:
+Clone the Farm Build Nutrient Calculator Prototype repository using [git](http://git-scm.com/):
 
 ```git clone https://github.com/angular/farm-build-nutrient-calculator.git```
 
@@ -33,8 +33,8 @@ Clone the Farm Build Nutrient Calculator Prototype repository using [git]:
 We have two kinds of dependencies in this project: tools and angular framework code.  The tools help
 us manage and test the application.
 
-* We get the tools we depend upon via `npm`, the [node package manager][npm].
-* We get the angular code via `bower`, a [client-side code package manager][bower].
+* We get the tools we depend upon via `npm`, the [node package manager](https://www.npmjs.com/).
+* We get the angular code via `bower`, a [client-side code package manager](http://bower.io/).
 
 ```
 npm install
@@ -67,7 +67,7 @@ There are two kinds of tests in the Farm Build Nutrient Calculator Prototype app
 ### Running Unit Tests
 
 The Farm Build Nutrient Calculator Prototype app comes preconfigured with unit tests. These are written in
-[Jasmine][jasmine], which we run with the [Karma Test Runner][karma]. We provide a Karma
+[Jasmine][jasmine], which we run with the [Karma Test Runner](http://karma-runner.github.io/0.12/index.html). We provide a Karma
 configuration file to run them.
 
 * the configuration is found at `karma.conf.js`
@@ -81,8 +81,8 @@ npm test
 
 ### End to end testing
 
-The Farm Build Nutrient Calculator Prototype app comes with end-to-end tests, again written in [Jasmine][jasmine]. These tests
-are run with the [Protractor][protractor] End-to-End test runner.  It uses native events and has
+The Farm Build Nutrient Calculator Prototype app comes with end-to-end tests, again written in [Jasmine](http://jasmine.github.io/). These tests
+are run with the [Protractor](http://angular.github.io/protractor/#/) End-to-End test runner.  It uses native events and has
 special features for Angular applications.
 
 * the configuration is found at `protractor-conf.js`

@@ -1,6 +1,6 @@
 #Farm Build Nutrient Calculator
 
-This is the nutrient calculator module of farm build javaScript api.
+This is the nutrient calculator module of farm build javaScript library.
 
 A nutrient balance calculator for Australian dairy farms:
 In partnership with Murray Goulburn, DEDJTR has developed the science based ‘Dairy Farm Nutrient

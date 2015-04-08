@@ -12,8 +12,6 @@ status of your farm gives you the potential to save money.
 The nutrient balance model determines how efficiently a nutrient is being used on-farm. The amount of a
 nutrient leaving in farm products (milk or animals) is subtracted from nutrient inputs to calculate the nutrient
 balance (kg of nutrient per ha of land).
-The following example models the phosphorus balance on a dairy farm (233 ha). See over page for an
-overview of a nutrient balance and to compare your results with Australian dairy industry benchmarks.
 
 ***
 

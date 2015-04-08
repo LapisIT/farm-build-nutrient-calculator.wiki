@@ -15,8 +15,7 @@ balance (kg of nutrient per ha of land).
 
 ***
 
-The Whole Farm Nutrient Balance Calculator works with yearly totals. To help you fill in the Whole Farm
-Nutrient Balance it would be good to have the following data ready:
+The Whole Farm Nutrient Balance Calculator works with yearly totals. The following is the list of functions provided in this modules:
 * Numbers of Animals purchased for the year (Heavy Cattle, Average Cattle, Yearlings, Weaned
 young stock and Bobby Calves).
 * Forage Purchased (Hay and Silage) (Amount Purchased (Tonne/yr) by type).

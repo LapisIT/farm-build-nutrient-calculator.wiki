@@ -27,4 +27,5 @@ and Bobby Calves).
 * Legume – Whole Farm average legume percentage (%) the percentage of pasture legumes growing
 of the farm.
 
+
 ![Flow chart](https://www.lucidchart.com/publicSegments/view/55270110-c748-49ca-84eb-3b5c0a00ce7d/image.jpeg)
